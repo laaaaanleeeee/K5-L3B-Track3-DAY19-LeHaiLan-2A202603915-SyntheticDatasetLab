@@ -1,0 +1,14 @@
+{
+  "model": "qwen2.5:3b",
+  "host": "http://localhost:11434",
+  "n_tasks": 10,
+  "k": 4,
+  "n_errors": "1,2,3",
+  "start_seed": 0,
+  "temperature": 0.7,
+  "rejected_per_reason": 3,
+  "out": "out/pilot",
+  "system_prompt": "Bạn là công cụ sửa lỗi chính tả tiếng Việt. Chỉ sửa các từ viết sai chính tả, giữ nguyên mọi từ khác, không thêm hay bớt từ. Chỉ in ra đúng một dòng là câu đã sửa, không giải thích.",
+  "prompt_template": "Câu cần sửa: {noisy}",
+  "started_at": "2026-12-03 17:08:37"
+}

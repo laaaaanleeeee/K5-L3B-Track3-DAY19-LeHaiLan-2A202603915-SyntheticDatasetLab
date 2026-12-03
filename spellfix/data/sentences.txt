@@ -1,0 +1,62 @@
+# Câu gốc đúng chính tả, mỗi dòng một câu. Dòng bắt đầu bằng # bị bỏ qua.
+# Nguồn: tự viết cho lab (không lấy từ corpus bên ngoài).
+Tôi đang học ngành công nghệ thông tin ở trường đại học.
+Mẹ tôi thường đi chợ vào buổi sáng sớm mỗi ngày.
+Hôm nay trời mưa to nên đường phố rất vắng người.
+Bạn có biết quán cà phê nào yên tĩnh gần đây không?
+Chúng tôi đã hoàn thành dự án trước thời hạn một tuần.
+Cô giáo khen cả lớp vì bài kiểm tra đạt kết quả tốt.
+Anh ấy nghỉ làm hai ngày để về quê thăm gia đình.
+Những con gà trong vườn kêu rất to vào lúc bình minh.
+Tôi không hiểu tại sao máy tính lại khởi động chậm như vậy.
+Em gái tôi thích vẽ tranh phong cảnh và nghe nhạc cổ điển.
+Thư viện trường mở cửa từ bảy giờ sáng đến chín giờ tối.
+Chúng ta cần kiểm tra kỹ dữ liệu trước khi huấn luyện mô hình.
+Ông bà nội sống ở một ngôi nhà nhỏ cạnh bờ sông.
+Mình đã gửi tài liệu cho bạn qua thư điện tử rồi.
+Đội bóng của trường giành chiến thắng trong trận chung kết.
+Bác sĩ khuyên tôi nên ngủ đủ giấc và uống nhiều nước.
+Cửa hàng này bán rau củ tươi với giá khá rẻ.
+Sinh viên năm nhất thường gặp khó khăn khi làm quen với môi trường mới.
+Tôi được giao nhiệm vụ viết báo cáo tổng kết cuối năm.
+Chiếc ghế gỗ cũ trong góc phòng đã bị gãy một chân.
+Buổi họp sẽ bắt đầu lúc hai giờ chiều tại phòng khách.
+Cậu bé ngồi ghi chép cẩn thận từng lời thầy giáo giảng.
+Ngọn núi phía xa phủ đầy sương mù vào mùa đông.
+Chị ấy làm việc ở một công ty phần mềm lớn tại Hà Nội.
+Chúng tôi đi du lịch Đà Nẵng cùng nhau vào kỳ nghỉ hè.
+Người dân trong làng thường tổ chức lễ hội vào mùa xuân.
+Bạn nên đọc kỹ hướng dẫn trước khi sử dụng sản phẩm.
+Tôi không thích uống cà phê đen vì nó quá đắng.
+Con mèo nhà tôi hay nằm ngủ trên chiếc ghế dài cạnh cửa sổ.
+Giá xăng tăng khiến chi phí đi lại của mọi người cao hơn.
+Nhóm nghiên cứu đã công bố kết quả thí nghiệm mới nhất.
+Mỗi buổi sáng ông tôi đều đi bộ quanh hồ gần nhà.
+Em đã làm xong bài tập về nhà chưa hay vẫn còn đi chơi?
+Cơn bão lớn làm nhiều cây cối ven đường bị đổ.
+Tôi muốn mua một quyển sách về lịch sử Việt Nam.
+Học sinh cần mang theo giấy bút khi đi thi.
+Ngày mai chúng ta sẽ gặp nhau ở cổng trường lúc tám giờ.
+Chú tôi làm nghề trồng cà phê ở Tây Nguyên đã lâu.
+Họ không được phép vào khu vực này khi chưa có thẻ.
+Bức tranh treo trên tường được vẽ bởi một họa sĩ nổi tiếng.
+Tôi thường nghe đài phát thanh khi lái xe đi làm.
+Cô ấy nấu canh chua cá rất ngon theo cách của miền Nam.
+Kỳ thi cuối kỳ sẽ diễn ra vào giữa tháng sáu.
+Mình chưa biết nên chọn ngành gì cho phù hợp với bản thân.
+Ánh nắng buổi chiều chiếu qua khung cửa làm căn phòng ấm áp hơn.
+Bà ngoại kể cho tôi nghe nhiều câu chuyện cổ tích thú vị.
+Công việc này đòi hỏi sự kiên nhẫn và tính cẩn thận cao.
+Anh trai tôi vừa mua một chiếc xe máy mới màu đỏ.
+Chúng ta phải bảo vệ môi trường để thế hệ sau được sống tốt hơn.
+Bạn có thể giúp tôi mang mấy thùng hàng này lên tầng hai không?
+Trong giờ nghỉ trưa, nhân viên thường ăn cơm ở căng tin.
+Tôi đã ghé thăm ngôi chùa cổ nằm trên đỉnh đồi.
+Gió mùa đông bắc tràn về khiến nhiệt độ giảm mạnh.
+Thầy hiệu trưởng phát biểu khai mạc năm học mới.
+Người ta nói rằng kiên trì là chìa khóa của thành công.
+Hãy tắt điện và khóa cửa cẩn thận trước khi ra ngoài.
+Ở quê tôi, mọi nhà đều nuôi gà và trồng rau quanh vườn.
+Cô ấy vừa nhận được học bổng du học tại Nhật Bản.
+Tôi rất cảm ơn bạn vì đã giúp đỡ tôi trong lúc khó khăn.
+Ca sĩ ấy hát rất hay nên được nhiều khán giả yêu mến.

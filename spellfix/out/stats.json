@@ -1,0 +1,52 @@
+{
+  "runs_total": 200,
+  "api_errors": 0,
+  "graded": 200,
+  "pass": 73,
+  "fail": 127,
+  "pass_rate": 0.365,
+  "fail_by_reason": {
+    "missed": 84,
+    "rewrite": 39,
+    "overcorrect": 4
+  },
+  "pass_lenient": 73,
+  "pass_rate_lenient": 0.365,
+  "by_n_errors": {
+    "2": {
+      "runs": 100,
+      "pass": 37,
+      "pass_rate": 0.37
+    },
+    "3": {
+      "runs": 100,
+      "pass": 36,
+      "pass_rate": 0.36
+    }
+  },
+  "fix_rate_by_error_type": {
+    "phu_am_dau": {
+      "errors": 134,
+      "fixed": 88,
+      "rate": 0.6567
+    },
+    "teencode": {
+      "errors": 42,
+      "fixed": 38,
+      "rate": 0.9048
+    },
+    "telex": {
+      "errors": 225,
+      "fixed": 155,
+      "rate": 0.6889
+    }
+  },
+  "tasks": {
+    "total": 50,
+    "all_pass": 10,
+    "all_fail": 26,
+    "mixed": 14
+  },
+  "kept": 24,
+  "kept_duplicates_removed": 49
+}
